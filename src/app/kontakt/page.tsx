@@ -2,7 +2,6 @@ import { getPostById } from "@/lib/data/posts";
 import clearHtmlFromString from "@/lib/utils/clear-html-from-string";
 import { kontaktPostId } from "@/lib/utils/constants";
 import DisplayHTML from "@/modules/common/components/display-html";
-import ContactForm from "@/modules/contact/form";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -41,9 +40,6 @@ export default async function KontaktPage() {
             className="[&_a]:text-blue-500 [&_a]:hover:underline [&_h1]:text-4xl [&_h2]:text-3xl [&_h3]:text-2xl [&_h4]:text-xl [&_h5]:text-lg"
             html={post.content.rendered}
           />
-        </div>
-        <div className="flex-1">
-          <ContactForm />
         </div>
       </section>
     </main>
